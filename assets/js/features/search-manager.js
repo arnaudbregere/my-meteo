@@ -74,10 +74,13 @@ export async function fetchWeatherForCity(cityName) {
     if (!data?.main) {
       return { error: 'Données météo invalides' };
     }
+    // Ajoute à l'historique de recherche
+    addToSearchHistory(cityName);
 
-    await addToSearchHistory(cityName);
-
-    return { data, location: location.displayName };
+    return {
+      data,
+      location: location.displayName
+    };
   } catch (err) {
     console.error('Erreur lors du chargement:', err);
     return { error: 'Erreur lors du chargement' };

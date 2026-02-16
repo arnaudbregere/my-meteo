@@ -33,11 +33,11 @@
 }
  
 .meteo-results-title {
-    color: var(--color-white); /* Optimisé : variable color */
+    color: var(--color-white); 
     width:100%;
     text-align: center;
-    margin-bottom: var(--spacing-xl); /* Optimisé : variable spacing */
-    padding-bottom: var(--spacing-xl); /* Optimisé : variable spacing */
+    margin-bottom: var(--spacing-xl); 
+    padding-bottom: var(--spacing-xl); 
 }
  
 /* Skeleton réaliste avec plusieurs lignes pour le titre */
@@ -49,18 +49,18 @@
   right: 20px;
   height: 32px;
   background: inherit;
-  border-radius: var(--radius-sm); /* Optimisé : variable radius */
+  border-radius: var(--radius-sm); 
   animation: inherit;
 }
  
 .meteo-results-title.skeleton::before {
   top: 20px;
-  width: 75%; /* Ligne longue : ville */
+  width: 75%; 
 }
  
 .meteo-results-title.skeleton::after {
   top: 68px;
-  width: 55%; /* Ligne moyenne : temp + condition */
+  width: 55%; 
 }
  
  
@@ -137,13 +137,13 @@
 .meteo-results-details-item.skeleton::before {
   content: '';
   position: absolute;
-  left: 60px; /* Après l'icône */
+  left: 60px; 
   top: 50%;
   transform: translateY(-50%);
   width: 60%;
   height: 24px;
   background: inherit;
-  border-radius: var(--radius-sm); /* Optimisé : variable radius */
+  border-radius: var(--radius-sm);
   animation: inherit;
 }
  
@@ -167,8 +167,8 @@
  
 .skeleton {
   background: linear-gradient(90deg,
-    #a0c4ff 25%, /* Base bleue foncée pour plus de profondeur */
-    #ffffff 37.5%, /* Pic blanc hyper lumineux (étendu pour plus d'impact) */
+    #a0c4ff 25%, 
+    #ffffff 37.5%,
     #ffffff 50%,
     #ffffff 62.5%,
     #a0c4ff 75%
@@ -176,7 +176,7 @@
   background-size: 200% 100%;
   animation: shimmer 3s infinite linear;
   -webkit-animation: shimmer 3s infinite linear;
-  border-radius: var(--radius-md); /* Optimisé : variable radius */
+  border-radius: var(--radius-md); 
   position: relative;
   overflow: hidden;
 }
