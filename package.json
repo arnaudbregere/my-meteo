@@ -2,10 +2,17 @@
   "name": "my-meteo",
   "version": "1.0.0",
   "description": "Application météo en temps réel",
+  "type": "module",
   "main": "index.html",
   "scripts": {
-    "start": "npx http-server"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "npm run dev"
   },
   "author": "Arnaud BREGERE",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
 }
