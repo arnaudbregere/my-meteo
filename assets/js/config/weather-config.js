@@ -2,7 +2,7 @@
 
 
 // Clé API OpenWeatherMap
-export const API_KEY = "2e126ccf8299a2eef2da7d5bf2bdf946";
+export const API_KEY = import.meta.env.VITE_OWM_API_KEY;
 
 // Chemin vers les assets SVG
 export const SVG_PATH = "assets/images/svg/";
